@@ -1,0 +1,43 @@
+{
+  "name": "SHINee",
+  "korean_name": "샤이니",
+  "japanese_name": "シャイニー",
+  "debut_date": "2008-05-25",
+  "debut_japan_date": "2011-06-22",
+  "debut_song": "Replay (姐姐 妳太美了)",
+  "company": "SM Entertainment",
+  "fandom_name": "SHINee WORLD (Shawol)",
+  "official_color": "Pearl Aqua (湖水绿)",
+  "official_greeting": "Hello. We are SHINee!",
+  "members_current": [
+    "Onew (温流)",
+    "Key (基范)",
+    "Minho (珉豪)",
+    "Taemin (泰民)"
+  ],
+  "members_past": [
+    "Jonghyun (钟铉) - 2008~2017"
+  ],
+  "genres": [
+    "K-pop",
+    "J-pop",
+    "R&B",
+    "EDM",
+    "Hip Hop"
+  ],
+  "titles": [
+    "Princes of K-pop"
+  ],
+  "description": "SHINee 是韩国SM娱乐于2008年推出的五人男子音乐团体，初始成员包括温流、钟铉、Key、珉豪及泰民，由温流担任队长。2017年12月18日钟铉逝世后，组合以四人体制活动。团名'SHINee'是由'Shine'名词型加上'ee'组合而成，意为'获得光芒的人'。",
+  "sns": {
+    "website_kr": "https://www.smtown.com/artist/musician/38",
+    "website_jp": "https://www.universal-music.co.jp/shinee/",
+    "instagram": "https://www.instagram.com/shinee/",
+    "twitter": "https://twitter.com/SHINee",
+    "youtube": "https://www.youtube.com/@SHINee",
+    "tiktok": "https://www.tiktok.com/@shinee_official",
+    "weverse": "https://weverse.io/shinee/feed",
+    "weibo": "https://www.weibo.com/SHINee",
+    "facebook": "https://www.facebook.com/shinee"
+  }
+}

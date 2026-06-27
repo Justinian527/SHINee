@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Onew",
+    "kname": "온유",
+    "image": "/images/members/onew.jpg",
+    "position": "队长 · 主唱",
+    "info": [
+      { "label": "本名", "value": "李珍基 (Lee Jin-ki)" },
+      { "label": "生日", "value": "1989-12-14" },
+      { "label": "身高", "value": "177 cm" },
+      { "label": "血型", "value": "O" },
+      { "label": "MBTI", "value": "INTP" },
+      { "label": "担当", "value": "队长、主唱" },
+      { "label": "Solo 出道", "value": "2018-12-05" },
+      { "label": "应援色", "value": "绿色" }
+    ],
+    "facts": [
+      "出生于京畿道光明市",
+      "独生子",
+      "学历: 青云大学",
+      "昵称: Dubu、温兔子、温饭",
+      "粉丝名: MVPs",
+      "入伍: 2018-12, 退伍: 2020-07"
+    ]
+  },
+  {
+    "name": "Jonghyun",
+    "kname": "종현",
+    "image": "/images/members/jonghyun.webp",
+    "position": "主唱",
+    "info": [
+      { "label": "本名", "value": "金钟铉 (Kim Jong-hyun)" },
+      { "label": "生日", "value": "1990-04-08" },
+      { "label": "身高", "value": "173 cm" },
+      { "label": "血型", "value": "AB" },
+      { "label": "担当", "value": "主唱" },
+      { "label": "活动期间", "value": "2008~2017" },
+      { "label": "Solo 出道", "value": "2015-01-12" },
+      { "label": "备注", "value": "2017-12-18 离世" }
+    ],
+    "facts": [
+      "出生于首尔",
+      "妹妹: 金素丹",
+      "学历: 明知大学",
+      "创作型歌手，参与多首自作曲",
+      "昵称: 金不灵、Jjong",
+      "出版书籍《山荷叶》"
+    ]
+  },
+  {
+    "name": "Key",
+    "kname": "키",
+    "image": "/images/members/key.jpg",
+    "position": "领Rapper · 领舞",
+    "info": [
+      { "label": "本名", "value": "金基范 (Kim Ki-bum)" },
+      { "label": "生日", "value": "1991-09-23" },
+      { "label": "身高", "value": "178 cm" },
+      { "label": "血型", "value": "B" },
+      { "label": "MBTI", "value": "INFP" },
+      { "label": "担当", "value": "领Rapper、领舞、主唱" },
+      { "label": "Solo 出道", "value": "2018-11-26" },
+      { "label": "小分队", "value": "Toheart" }
+    ],
+    "facts": [
+      "出生于大邱",
+      "精通英语、日语、韩语",
+      "以时尚感著称",
+      "昵称: 基范、Key Bomb",
+      "活跃于音乐剧演员领域",
+      "入伍: 2019-03, 退伍: 2020-09"
+    ]
+  },
+  {
+    "name": "Minho",
+    "kname": "민호",
+    "image": "/images/members/minho.jpg",
+    "position": "主Rapper · 门面",
+    "info": [
+      { "label": "本名", "value": "崔珉豪 (Choi Min-ho)" },
+      { "label": "生日", "value": "1991-12-09" },
+      { "label": "身高", "value": "183 cm" },
+      { "label": "血型", "value": "B" },
+      { "label": "MBTI", "value": "ENFP" },
+      { "label": "担当", "value": "主Rapper、主唱、门面" },
+      { "label": "Solo 出道", "value": "2022-12-21" },
+      { "label": "演员活动", "value": "电视剧 & 电影" }
+    ],
+    "facts": [
+      "出生于仁川",
+      "哥哥: 崔珉锡",
+      "学历: 建国大学",
+      "活跃于演员领域",
+      "昵称: 珉豪、不灭的火",
+      "入伍: 2019-04, 退伍: 2020-11"
+    ]
+  },
+  {
+    "name": "Taemin",
+    "kname": "태민",
+    "image": "/images/members/taemin.jpg",
+    "position": "主舞 · 主唱",
+    "info": [
+      { "label": "本名", "value": "李泰民 (Lee Tae-min)" },
+      { "label": "生日", "value": "1993-07-18" },
+      { "label": "身高", "value": "178 cm" },
+      { "label": "血型", "value": "B" },
+      { "label": "MBTI", "value": "INFP" },
+      { "label": "担当", "value": "主舞、主唱、忙内" },
+      { "label": "Solo 出道", "value": "2014-08-18" },
+      { "label": "小分队", "value": "SuperM" }
+    ],
+    "facts": [
+      "出生于首尔",
+      "哥哥: 李泰成",
+      "学历: 翰林艺术高中",
+      "K-pop 公认最佳舞者之一",
+      "昵称: 泰民、Dancing Machine",
+      "入伍: 2021-05, 退伍: 2023-04"
+    ]
+  }
+]

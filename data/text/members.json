@@ -1,0 +1,127 @@
+[
+  {
+    "stage_name": "Onew",
+    "korean_name": "온유",
+    "birth_name": "Lee Jin-ki (李珍基)",
+    "birthday": "1989-12-14",
+    "zodiac": "Sagittarius",
+    "height_cm": 177,
+    "weight_kg": 61,
+    "blood_type": "O",
+    "mbti": "INTP",
+    "nationality": "Korean",
+    "position": "Leader, Main Vocalist",
+    "sub_units": [],
+    "solo_debut": "2018-12-05 (mini album VOICE)",
+    "instagram": "https://www.instagram.com/dlstmxkakwldrl/",
+    "facts": [
+      "Born in Gwangmyeong, Gyeonggi-do",
+      "Only child",
+      "Education: Chungwoon University, Major in Music Broadcasting",
+      "Nicknames: Dubu, Ontokki, Onewhan",
+      "Official color: Green",
+      "Fan name: MVPs",
+      "Enlisted: 2018-12-10, Discharged: 2020-07-20"
+    ]
+  },
+  {
+    "stage_name": "Jonghyun",
+    "korean_name": "종현",
+    "birth_name": "Kim Jong-hyun (金钟铉)",
+    "birthday": "1990-04-08",
+    "zodiac": "Aries",
+    "height_cm": 173,
+    "weight_kg": 56,
+    "blood_type": "AB",
+    "nationality": "Korean",
+    "position": "Main Vocalist",
+    "years_active": "2008~2017",
+    "note": "Passed away on December 18, 2017",
+    "solo_debut": "2015-01-12 (mini album BASE)",
+    "facts": [
+      "Born in Seoul, South Korea",
+      "Sister: Kim So-dam",
+      "Education: Myongji University (Musical Theater)",
+      "Self-produced songwriter",
+      "Nicknames: Bling Bling, Jjong",
+      "Released solo album 'She is' (2016)",
+      "Published book 'Skeleton Flower' (2015)"
+    ]
+  },
+  {
+    "stage_name": "Key",
+    "korean_name": "키",
+    "birth_name": "Kim Ki-bum (金基范)",
+    "birthday": "1991-09-23",
+    "zodiac": "Libra",
+    "height_cm": 178,
+    "weight_kg": 59,
+    "blood_type": "B",
+    "mbti": "INFP",
+    "nationality": "Korean",
+    "position": "Lead Rapper, Lead Dancer, Vocalist",
+    "sub_units": [
+      "Toheart (with Woohyun of Infinite)"
+    ],
+    "solo_debut": "2018-11-26 (mini album FACE)",
+    "instagram": "https://www.instagram.com/bumkeyk/",
+    "facts": [
+      "Born in Daegu, South Korea",
+      "Fluent in English, Japanese, Korean",
+      "Known for his fashion sense",
+      "Nicknames: Kibum, Key Bomb",
+      "Also active as a musical actor",
+      "Enlisted: 2019-03-04, Discharged: 2020-09-24"
+    ]
+  },
+  {
+    "stage_name": "Minho",
+    "korean_name": "민호",
+    "birth_name": "Choi Min-ho (崔珉豪)",
+    "birthday": "1991-12-09",
+    "zodiac": "Sagittarius",
+    "height_cm": 183,
+    "weight_kg": 60,
+    "blood_type": "B",
+    "mbti": "ENFP",
+    "nationality": "Korean",
+    "position": "Main Rapper, Vocalist, Visual",
+    "solo_debut": "2022-12-21 (single album CHASE)",
+    "instagram": "https://www.instagram.com/choi_minho_2016/",
+    "facts": [
+      "Born in Incheon, South Korea",
+      "Brother: Choi Min-seok",
+      "Education: Konkuk University (Film Arts)",
+      "Active as actor in dramas and films",
+      "Nicknames: Minho, Flaming Charisma",
+      "Enlisted: 2019-04-15, Discharged: 2020-11-15"
+    ]
+  },
+  {
+    "stage_name": "Taemin",
+    "korean_name": "태민",
+    "birth_name": "Lee Tae-min (李泰民)",
+    "birthday": "1993-07-18",
+    "zodiac": "Cancer",
+    "height_cm": 178,
+    "weight_kg": 59,
+    "blood_type": "B",
+    "mbti": "INFP",
+    "nationality": "Korean",
+    "position": "Main Dancer, Vocalist, Maknae",
+    "sub_units": [
+      "SuperM"
+    ],
+    "solo_debut": "2014-08-18 (mini album ACE)",
+    "instagram": "https://www.instagram.com/taemin_iga/",
+    "facts": [
+      "Born in Seoul, South Korea",
+      "Brother: Lee Tae-sung",
+      "Education: Hanlim Multi Art School",
+      "Known as one of the best dancers in K-pop",
+      "Nicknames: Taeminnie, Dancing Machine",
+      "Enlisted: 2021-05-31, Discharged: 2023-04-04",
+      "Member of SuperM"
+    ]
+  }
+]

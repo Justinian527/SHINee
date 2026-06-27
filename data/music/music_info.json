@@ -1,0 +1,1599 @@
+{
+  "total_songs": 100,
+  "total_albums": 60,
+  "netease_songs": [
+    {
+      "id": 432792950,
+      "name": "透明雨伞 (Don’t Let Me Go)",
+      "album_id": 34897749,
+      "album_name": "1 of 1 - The 5th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 223352
+    },
+    {
+      "id": 22761985,
+      "name": "누난 너무 예뻐 (Replay)",
+      "album_id": 2090720,
+      "album_name": "누난 너무 예뻐 (Replay)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 216453
+    },
+    {
+      "id": 22761932,
+      "name": "Lucifer",
+      "album_id": 2090715,
+      "album_name": "Lucifer",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 233986
+    },
+    {
+      "id": 25727705,
+      "name": "Replay",
+      "album_id": 529100,
+      "album_name": "Replay -君は仆のeverything-",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 213405
+    },
+    {
+      "id": 22761945,
+      "name": "Ring Ding Dong",
+      "album_id": 2090716,
+      "album_name": "Year of Us",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 233280
+    },
+    {
+      "id": 22761924,
+      "name": "Hello",
+      "album_id": 2090714,
+      "album_name": "Hello",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 183613
+    },
+    {
+      "id": 32102385,
+      "name": "View",
+      "album_id": 3152277,
+      "album_name": "Odd - The 4th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 190821
+    },
+    {
+      "id": 22761862,
+      "name": "夏洛克",
+      "album_id": 2090711,
+      "album_name": "‘Sherlock’ SHINee The 4th Mini Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 237215
+    },
+    {
+      "id": 22813994,
+      "name": "LUCIFER",
+      "album_id": 2097225,
+      "album_name": "SM Best Album 3",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 233235
+    },
+    {
+      "id": 22761902,
+      "name": "LUCIFER",
+      "album_id": 2090713,
+      "album_name": "THE FIRST",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 234066
+    },
+    {
+      "id": 29428322,
+      "name": "Downtown Baby",
+      "album_id": 3022038,
+      "album_name": "I'm Your Boy",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 235195
+    },
+    {
+      "id": 5390567,
+      "name": "Kiss Kiss Kiss",
+      "album_id": 529094,
+      "album_name": "JULIETTE",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 213226
+    },
+    {
+      "id": 440403718,
+      "name": "투명 우산 (Don’t Let Me Go)",
+      "album_id": 34923673,
+      "album_name": "1 and 1 - The 5th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 223352
+    },
+    {
+      "id": 32102395,
+      "name": "An Encore",
+      "album_id": 3152277,
+      "album_name": "Odd - The 4th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 244998
+    },
+    {
+      "id": 5406767,
+      "name": "Stand By Me",
+      "album_id": 531263,
+      "album_name": "꽃보다 남자 OST",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 245053
+    },
+    {
+      "id": 25727706,
+      "name": "Hello",
+      "album_id": 529100,
+      "album_name": "Replay -君は仆のeverything-",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 183613
+    },
+    {
+      "id": 22761946,
+      "name": "JoJo",
+      "album_id": 2090716,
+      "album_name": "Year of Us",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 219053
+    },
+    {
+      "id": 5390505,
+      "name": "LUCIFER",
+      "album_id": 529089,
+      "album_name": "LUCIFER",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 234066
+    },
+    {
+      "id": 27836877,
+      "name": "Everybody",
+      "album_id": 2685114,
+      "album_name": "The 5th Mini Album 'Everybody'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 249291
+    },
+    {
+      "id": 414118350,
+      "name": "君のせいで",
+      "album_id": 34700583,
+      "album_name": "君のせいで",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 261840
+    },
+    {
+      "id": 37720466,
+      "name": "Stand By Me",
+      "album_id": 3422133,
+      "album_name": "꽃보다 남자 Best Collection",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 245053
+    },
+    {
+      "id": 22761975,
+      "name": "누난 너무 예뻐 (Replay)",
+      "album_id": 2090719,
+      "album_name": "The SHINee World - The First Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 213826
+    },
+    {
+      "id": 40729153,
+      "name": "Sing Your Song",
+      "album_id": 3439598,
+      "album_name": "D×D×D",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 244880
+    },
+    {
+      "id": 30967683,
+      "name": "LOVE",
+      "album_id": 3107090,
+      "album_name": "Your Number",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 261066
+    },
+    {
+      "id": 26090084,
+      "name": "Dream Girl",
+      "album_id": 2390008,
+      "album_name": "SHINee The 3rd Album Chapter 1. 'Dream Girl-The Misconceptions Of You'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 180165
+    },
+    {
+      "id": 2144322923,
+      "name": "기억을 걷는 시간 (Live)",
+      "album_id": 191786278,
+      "album_name": "바라던 바다",
+      "album_pic": "",
+      "artists": [
+        "ROSÉ",
+        "温流"
+      ],
+      "duration": 220029
+    },
+    {
+      "id": 5390617,
+      "name": "Hello(Japanese)",
+      "album_id": 529100,
+      "album_name": "Replay -君は仆のeverything-",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 185413
+    },
+    {
+      "id": 2026835715,
+      "name": "별 하나 (Live)",
+      "album_id": 0,
+      "album_name": "",
+      "album_pic": "",
+      "artists": [
+        "温流",
+        "NINGNING"
+      ],
+      "duration": 234501
+    },
+    {
+      "id": 22761979,
+      "name": "너 아니면 안 되는걸 (Romantic)",
+      "album_id": 2090719,
+      "album_name": "The SHINee World - The First Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 293853
+    },
+    {
+      "id": 22813986,
+      "name": "姐姐真漂亮 (Replay)",
+      "album_id": 2097225,
+      "album_name": "SM Best Album 3",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 213405
+    },
+    {
+      "id": 26256252,
+      "name": "Why So Serious?",
+      "album_id": 2436063,
+      "album_name": "SHINee The 3rd Album Chapter 2. 'Why So Serious? -The Misconceptions Of Me'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 219600
+    },
+    {
+      "id": 22735511,
+      "name": "Lollipop (feat. SHINee)",
+      "album_id": 2087585,
+      "album_name": "匹诺曹 - f(x) The 1st Album",
+      "album_pic": "",
+      "artists": [
+        "f(x)",
+        "SHINee"
+      ],
+      "duration": 190586
+    },
+    {
+      "id": 1297747315,
+      "name": "Sunny Side",
+      "album_id": 72069727,
+      "album_name": "Sunny Side",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 207145
+    },
+    {
+      "id": 454966093,
+      "name": "Diamond Sky",
+      "album_id": 35138330,
+      "album_name": "FIVE",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 252542
+    },
+    {
+      "id": 27618683,
+      "name": "君がいる世界",
+      "album_id": 2648472,
+      "album_name": "1000年、ずっとそばにいて… [初回盤]",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 202000
+    },
+    {
+      "id": 22761963,
+      "name": "누난 너무 예뻐 (Replay)",
+      "album_id": 2090718,
+      "album_name": "SHINee The First Album (Repackage) - Amigo",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 214373
+    },
+    {
+      "id": 2058972195,
+      "name": "HARD",
+      "album_id": 168368111,
+      "album_name": "HARD - The 8th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 176720
+    },
+    {
+      "id": 22761984,
+      "name": "사.계.한 (Love Should Go On)",
+      "album_id": 2090720,
+      "album_name": "누난 너무 예뻐 (Replay)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 191386
+    },
+    {
+      "id": 1316577684,
+      "name": "I Want You",
+      "album_id": 73703047,
+      "album_name": "The Story of Light' Epilogue - The 6th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 184798
+    },
+    {
+      "id": 36103586,
+      "name": "Lucifer (2012年MAMA颁奖典礼现场版)",
+      "album_id": 3377122,
+      "album_name": "Covers & Unreleased Songs",
+      "album_pic": "",
+      "artists": [
+        "EXO",
+        "SHINee"
+      ],
+      "duration": 83043
+    },
+    {
+      "id": 29428326,
+      "name": "3 2 1",
+      "album_id": 3022038,
+      "album_name": "I'm Your Boy",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 213746
+    },
+    {
+      "id": 27618682,
+      "name": "1000年、ずっとそばにいて…",
+      "album_id": 2648472,
+      "album_name": "1000年、ずっとそばにいて… [初回盤]",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 256000
+    },
+    {
+      "id": 1297742334,
+      "name": "I Want You (Japanese Ver.)",
+      "album_id": 72069727,
+      "album_name": "Sunny Side",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 189520
+    },
+    {
+      "id": 5390614,
+      "name": "Replay -君は仆のeverything-",
+      "album_id": 529100,
+      "album_name": "Replay -君は仆のeverything-",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 216000
+    },
+    {
+      "id": 440403705,
+      "name": "Tell Me What To Do",
+      "album_id": 34923673,
+      "album_name": "1 and 1 - The 5th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 246786
+    },
+    {
+      "id": 553815086,
+      "name": "Replay -君は僕のeverything-",
+      "album_id": 38402026,
+      "album_name": "SHINee THE BEST FROM NOW ON",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 216000
+    },
+    {
+      "id": 2144322925,
+      "name": "Lucky (Live)",
+      "album_id": 191786278,
+      "album_name": "바라던 바다",
+      "album_pic": "",
+      "artists": [
+        "温流",
+        "ROSÉ"
+      ],
+      "duration": 196067
+    },
+    {
+      "id": 1866500128,
+      "name": "SUPERSTAR",
+      "album_id": 131285220,
+      "album_name": "SUPERSTAR",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 174705
+    },
+    {
+      "id": 446732157,
+      "name": "Winter Wonderland",
+      "album_id": 35044515,
+      "album_name": "Winter Wonderland (X'mas Special Edition)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 248000
+    },
+    {
+      "id": 574919831,
+      "name": "네가 남겨둔 말 (Our Page)",
+      "album_id": 39723574,
+      "album_name": "'The Story of Light' EP.3 - The 6th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 239721
+    },
+    {
+      "id": 30967682,
+      "name": "Your Number",
+      "album_id": 3107090,
+      "album_name": "Your Number",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 259013
+    },
+    {
+      "id": 553815088,
+      "name": "Sherlock (Japanese ver.)",
+      "album_id": 38402026,
+      "album_name": "SHINee THE BEST FROM NOW ON",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 240693
+    },
+    {
+      "id": 1297747314,
+      "name": "Good Evening (Japanese Ver.)",
+      "album_id": 72069727,
+      "album_name": "Sunny Side",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 225160
+    },
+    {
+      "id": 27836878,
+      "name": "相思病",
+      "album_id": 2685114,
+      "album_name": "The 5th Mini Album 'Everybody'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 229675
+    },
+    {
+      "id": 432792946,
+      "name": "1 of 1",
+      "album_id": 34897749,
+      "album_name": "1 of 1 - The 5th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 203884
+    },
+    {
+      "id": 32102387,
+      "name": "Love Sick",
+      "album_id": 3152277,
+      "album_name": "Odd - The 4th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 200181
+    },
+    {
+      "id": 27599719,
+      "name": "Boys Meet U",
+      "album_id": 2643410,
+      "album_name": "Boys Meet U",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 166826
+    },
+    {
+      "id": 5390677,
+      "name": "하루(Christmas Version)",
+      "album_id": 529107,
+      "album_name": "하루 (X-Mas)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 229413
+    },
+    {
+      "id": 22761904,
+      "name": "To Your Heart",
+      "album_id": 2090713,
+      "album_name": "THE FIRST",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 201377
+    },
+    {
+      "id": 2643195337,
+      "name": "Because Of You (Feat. NINGNING of aespa)",
+      "album_id": 252780770,
+      "album_name": "CALL BACK - The 1st Album",
+      "album_pic": "",
+      "artists": [
+        "珉豪",
+        "NINGNING"
+      ],
+      "duration": 189626
+    },
+    {
+      "id": 446728226,
+      "name": "Melody",
+      "album_id": 35044515,
+      "album_name": "Winter Wonderland (X'mas Special Edition)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 254293
+    },
+    {
+      "id": 34916655,
+      "name": "当爱已成往事",
+      "album_id": 3288038,
+      "album_name": "热门华语281",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 187032
+    },
+    {
+      "id": 1836823157,
+      "name": "原地 (Area)",
+      "album_id": 125906675,
+      "album_name": "Atlantis - The 7th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 207146
+    },
+    {
+      "id": 28381707,
+      "name": "Stand By Me",
+      "album_id": 2785087,
+      "album_name": "SHINee WORLD Ⅱ in Seoul",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 241213
+    },
+    {
+      "id": 1836820181,
+      "name": "Atlantis",
+      "album_id": 125906675,
+      "album_name": "Atlantis - The 7th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 178213
+    },
+    {
+      "id": 25779046,
+      "name": "双月之夜 (Two Moons) feat. KEY(SHINee) (Chinese Ver.)",
+      "album_id": 2312006,
+      "album_name": "'MAMA' EXO-M The 1st Mini Album",
+      "album_pic": "",
+      "artists": [
+        "EXO-M",
+        "KEY"
+      ],
+      "duration": 176936
+    },
+    {
+      "id": 1822259063,
+      "name": "空白 (Kind)",
+      "album_id": 123395209,
+      "album_name": "Don't Call Me - The 7th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 200839
+    },
+    {
+      "id": 1316577676,
+      "name": "去接你 (Good Evening)",
+      "album_id": 73703047,
+      "album_name": "The Story of Light' Epilogue - The 6th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 223514
+    },
+    {
+      "id": 5374638,
+      "name": "双月之夜 (Two Moons) feat. KEY (SHINee)",
+      "album_id": 526835,
+      "album_name": "'MAMA' EXO-K The 1st Mini Album",
+      "album_pic": "",
+      "artists": [
+        "EXO-K",
+        "KEY"
+      ],
+      "duration": 176936
+    },
+    {
+      "id": 22761909,
+      "name": "BETTER",
+      "album_id": 2090713,
+      "album_name": "THE FIRST",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 190573
+    },
+    {
+      "id": 22761910,
+      "name": "Hello",
+      "album_id": 2090713,
+      "album_name": "THE FIRST",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 183613
+    },
+    {
+      "id": 22761978,
+      "name": "산소같은 너 (Love Like Oxygen)",
+      "album_id": 2090719,
+      "album_name": "The SHINee World - The First Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 182893
+    },
+    {
+      "id": 574919832,
+      "name": "Tonight",
+      "album_id": 39723574,
+      "album_name": "'The Story of Light' EP.3 - The 6th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 231307
+    },
+    {
+      "id": 399366438,
+      "name": "Yêu Lại Từ Đầu",
+      "album_id": 3131186,
+      "album_name": "最新热歌慢摇99",
+      "album_pic": "",
+      "artists": [
+        "JAY B",
+        "KEY",
+        "天地"
+      ],
+      "duration": 183588
+    },
+    {
+      "id": 22761974,
+      "name": "내 곁에만 있어 (Best Place)",
+      "album_id": 2090719,
+      "album_name": "The SHINee World - The First Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 224840
+    },
+    {
+      "id": 553814105,
+      "name": "LUCIFER",
+      "album_id": 38402026,
+      "album_name": "SHINee THE BEST FROM NOW ON",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 234066
+    },
+    {
+      "id": 33599084,
+      "name": "Married To The Music",
+      "album_id": 3233015,
+      "album_name": "Married To The Music - The 4th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 214689
+    },
+    {
+      "id": 432792948,
+      "name": "SHIFT",
+      "album_id": 34897749,
+      "album_name": "1 of 1 - The 5th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 182001
+    },
+    {
+      "id": 1822257084,
+      "name": "Don't Call Me",
+      "album_id": 123395209,
+      "album_name": "Don't Call Me - The 7th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 220173
+    },
+    {
+      "id": 32102388,
+      "name": "Romance",
+      "album_id": 3152277,
+      "album_name": "Odd - The 4th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 216009
+    },
+    {
+      "id": 448317802,
+      "name": "キセキ (Kiseki)",
+      "album_id": 34976270,
+      "album_name": "最新热歌慢摇 121",
+      "album_pic": "",
+      "artists": [
+        "珉豪"
+      ],
+      "duration": 315369
+    },
+    {
+      "id": 572890520,
+      "name": "I Want You",
+      "album_id": 39563686,
+      "album_name": "'The Story of Light' EP.2 - The 6th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 184798
+    },
+    {
+      "id": 27562016,
+      "name": "Dream Girl",
+      "album_id": 2639001,
+      "album_name": "The Misconceptions Of Us",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 182160
+    },
+    {
+      "id": 40729148,
+      "name": "View (Japanese ver.)",
+      "album_id": 3439598,
+      "album_name": "D×D×D",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 192773
+    },
+    {
+      "id": 22761943,
+      "name": "사.계.후",
+      "album_id": 2090715,
+      "album_name": "Lucifer",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 175746
+    },
+    {
+      "id": 26256246,
+      "name": "Evil",
+      "album_id": 2436063,
+      "album_name": "SHINee The 3rd Album Chapter 2. 'Why So Serious? -The Misconceptions Of Me'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 207033
+    },
+    {
+      "id": 1874111352,
+      "name": "Hate that… (Feat. TAEYEON)",
+      "album_id": 132516025,
+      "album_name": "Hate that…",
+      "album_pic": "",
+      "artists": [
+        "KEY",
+        "太妍"
+      ],
+      "duration": 185413
+    },
+    {
+      "id": 29789314,
+      "name": "Colorful",
+      "album_id": 3079696,
+      "album_name": "The 3rd Concert Album 'SHINee WORLD Ⅲ in SEOUL'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 246946
+    },
+    {
+      "id": 1836820185,
+      "name": "Body Rhythm",
+      "album_id": 125906675,
+      "album_name": "Atlantis - The 7th Album Repackage",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 192053
+    },
+    {
+      "id": 410628036,
+      "name": "누난 너무 예뻐 (Replay) (Shinee World 4 Ver.) (Live)",
+      "album_id": 34670011,
+      "album_name": "SHINee WORLD IV - The 4th Concert Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 301493
+    },
+    {
+      "id": 26256248,
+      "name": "无法离开",
+      "album_id": 2436063,
+      "album_name": "SHINee The 3rd Album Chapter 2. 'Why So Serious? -The Misconceptions Of Me'",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 280522
+    },
+    {
+      "id": 32102389,
+      "name": "离别之路",
+      "album_id": 3152277,
+      "album_name": "Odd - The 4th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 240934
+    },
+    {
+      "id": 433018104,
+      "name": "Prism",
+      "album_id": 34897749,
+      "album_name": "1 of 1 - The 5th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 191567
+    },
+    {
+      "id": 22761954,
+      "name": "소년, 소녀를 만나다 (Romeo + Juliette)",
+      "album_id": 2090717,
+      "album_name": "Romeo",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 279939
+    },
+    {
+      "id": 22761950,
+      "name": "줄리엣 (Juliette)",
+      "album_id": 2090717,
+      "album_name": "Romeo",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 207266
+    },
+    {
+      "id": 22761900,
+      "name": "LUCIFER (Rearranged) (Live)",
+      "album_id": 2090712,
+      "album_name": "SHINee World (The 1st Asia Tour Concert Album)",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 325173
+    },
+    {
+      "id": 2058972197,
+      "name": "Satellite",
+      "album_id": 168368111,
+      "album_name": "HARD - The 8th Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 208866
+    },
+    {
+      "id": 29428323,
+      "name": "LUCKY STAR",
+      "album_id": 3022038,
+      "album_name": "I'm Your Boy",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 204000
+    },
+    {
+      "id": 410628021,
+      "name": "Sherlock (Shinee World 4 Ver.) (Live)",
+      "album_id": 34670011,
+      "album_name": "SHINee WORLD IV - The 4th Concert Album",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 251400
+    },
+    {
+      "id": 27562036,
+      "name": "너와 나의 거리 (Selene 6.23)",
+      "album_id": 2639001,
+      "album_name": "The Misconceptions Of Us",
+      "album_pic": "",
+      "artists": [
+        "SHINee"
+      ],
+      "duration": 249226
+    }
+  ],
+  "netease_albums": [
+    {
+      "id": 168368111,
+      "name": "HARD - The 8th Album",
+      "pic_url": "http://p2.music.126.net/zb4Y2KZqiNRXKJ1sr-9kGQ==/109951168760847139.jpg",
+      "size": 10,
+      "publish_time": 1687708800000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 34897749,
+      "name": "1 of 1 - The 5th Album",
+      "pic_url": "http://p2.music.126.net/PlewVNsCmwj31MH9W7-xMQ==/109951168271738718.jpg",
+      "size": 9,
+      "publish_time": 1475596800000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090718,
+      "name": "SHINee The First Album (Repackage) - Amigo",
+      "pic_url": "http://p2.music.126.net/ETFk72hw8_FU_G2COBKY8w==/856519558061015.jpg",
+      "size": 15,
+      "publish_time": 1225209600000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090719,
+      "name": "The SHINee World - The First Album",
+      "pic_url": "http://p2.music.126.net/BYQPbzYopfjg1_K0kNffTA==/601432860416245.jpg",
+      "size": 12,
+      "publish_time": 1219852800000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090715,
+      "name": "Lucifer",
+      "pic_url": "http://p2.music.126.net/vW95mrGqPt89-2qYk69HQA==/879609302265986.jpg",
+      "size": 13,
+      "publish_time": 1279468800000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090711,
+      "name": "‘Sherlock’ SHINee The 4th Mini Album",
+      "pic_url": "http://p2.music.126.net/BGpGTpeckb39xcPSBLvcQQ==/109951163269946080.jpg",
+      "size": 7,
+      "publish_time": 1332086400000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090720,
+      "name": "누난 너무 예뻐 (Replay)",
+      "pic_url": "http://p2.music.126.net/YG0CmRSmeIOGa7REEceCWA==/910395627822214.jpg",
+      "size": 5,
+      "publish_time": 1211472000000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2390008,
+      "name": "SHINee The 3rd Album Chapter 1. 'Dream Girl-The Misconceptions Of You'",
+      "pic_url": "http://p2.music.126.net/sZoHVOeJReclZwI3rfLbkw==/109951168279725276.jpg",
+      "size": 9,
+      "publish_time": 1361203200000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 187224252,
+      "name": "IA/05 -SHINE-",
+      "pic_url": "http://p2.music.126.net/M_IOnOneX6tIx5X7FFDlAQ==/109951169369950782.jpg",
+      "size": 15,
+      "publish_time": 1706814937789,
+      "artist": "IA"
+    },
+    {
+      "id": 383574533,
+      "name": "Shine",
+      "pic_url": "http://p2.music.126.net/nVVM5LYVt1m-eu8_9Ls2SA==/109951173453407406.jpg",
+      "size": 1,
+      "publish_time": 1782403200000,
+      "artist": ""
+    },
+    {
+      "id": 381895214,
+      "name": "Shining Fever",
+      "pic_url": "http://p2.music.126.net/hZkPOS80r8jUTg4FoBDCYg==/109951173393671048.jpg",
+      "size": 3,
+      "publish_time": 1782316800000,
+      "artist": ""
+    },
+    {
+      "id": 354267913,
+      "name": "819Freestyle",
+      "pic_url": "http://p2.music.126.net/-r_f3zV9DgNale4_z5sNsQ==/109951172414734139.jpg",
+      "size": 1,
+      "publish_time": 1765641600000,
+      "artist": "王齐铭WatchMe"
+    },
+    {
+      "id": 282452357,
+      "name": "大把时间璀璨",
+      "pic_url": "http://p2.music.126.net/_gJgbfqTgWH2T1vk1Br1ig==/109951171911478103.jpg",
+      "size": 10,
+      "publish_time": 1756137600000,
+      "artist": "回春丹"
+    },
+    {
+      "id": 381053039,
+      "name": "Shine",
+      "pic_url": "http://p2.music.126.net/BL_T-b1yXH2y9_4PhRLgWA==/109951173364725685.jpg",
+      "size": 1,
+      "publish_time": 1782403200000,
+      "artist": "HUGEL"
+    },
+    {
+      "id": 2705016,
+      "name": "Shine-未来へかざす火のように-",
+      "pic_url": "http://p2.music.126.net/3KxLyOnzvKtWeRgxyp4fmg==/109951167247144783.jpg",
+      "size": 4,
+      "publish_time": 1384272000000,
+      "artist": "平原綾香"
+    },
+    {
+      "id": 47632,
+      "name": "Shining Boy & Little Randy (Original Motion Picture Soundtrack)",
+      "pic_url": "http://p2.music.126.net/9tFt0VHlR9RZRiH0eLHiGA==/109951172071349536.jpg",
+      "size": 20,
+      "publish_time": 1121875200000,
+      "artist": "坂本龍一"
+    },
+    {
+      "id": 2805329,
+      "name": "Do You Ever Shine?",
+      "pic_url": "http://p2.music.126.net/aZpzJf--Faw-NsLRZrrc1A==/109951168144461398.jpg",
+      "size": 6,
+      "publish_time": 1401811200000,
+      "artist": "五月天"
+    },
+    {
+      "id": 383409175,
+      "name": "Shine Shine",
+      "pic_url": "http://p2.music.126.net/n3ZFsDpogrGfiwuuGPN4qQ==/109951173449253308.jpg",
+      "size": 1,
+      "publish_time": 1782403200000,
+      "artist": "Padeh"
+    },
+    {
+      "id": 239889231,
+      "name": "How I Shine",
+      "pic_url": "http://p2.music.126.net/XQgLpatV-LFMdx55WuV8bA==/109951169706853419.jpg",
+      "size": 10,
+      "publish_time": 1719417600000,
+      "artist": "Top Barry"
+    },
+    {
+      "id": 381300575,
+      "name": "SHINE",
+      "pic_url": "http://p2.music.126.net/d3ebuAEl6PvnGVvUPZIqyw==/109951173371614086.jpg",
+      "size": 1,
+      "publish_time": 1782403200000,
+      "artist": "ROSELLE LEE"
+    },
+    {
+      "id": 383214690,
+      "name": "Он смотрит так, как будто раздевает",
+      "pic_url": "http://p2.music.126.net/S7g7ie7Ok2k4nrja1dTdvA==/109951173444511280.jpg",
+      "size": 1,
+      "publish_time": 1781884800000,
+      "artist": ""
+    },
+    {
+      "id": 383909029,
+      "name": "Shining Star",
+      "pic_url": "http://p2.music.126.net/8iT5eF-r2IQ6nirSS8fjaQ==/109951173463965523.jpg",
+      "size": 5,
+      "publish_time": 1782489600000,
+      "artist": ""
+    },
+    {
+      "id": 2801259,
+      "name": "Rice & Shine",
+      "pic_url": "http://p2.music.126.net/itkdsMFR8nYzaTiDdHO3tA==/109951165995320408.jpg",
+      "size": 11,
+      "publish_time": 1400083200000,
+      "artist": "陈奕迅"
+    },
+    {
+      "id": 260702072,
+      "name": "相见欢OST",
+      "pic_url": "http://p2.music.126.net/EhAPL8JRSar3zsKs0nsS5Q==/109951170419323950.jpg",
+      "size": 5,
+      "publish_time": 1738166400000,
+      "artist": "塞壬唱片-MSR"
+    },
+    {
+      "id": 279099243,
+      "name": "Shine",
+      "pic_url": "http://p2.music.126.net/9K6gbHZqLv9v6HuFnSdzpQ==/109951171533525936.jpg",
+      "size": 1,
+      "publish_time": 1754496000000,
+      "artist": "Donel"
+    },
+    {
+      "id": 268868478,
+      "name": "叁壹",
+      "pic_url": "http://p2.music.126.net/rh5oAjHCpAWgpNRLhJWhew==/109951170717990055.jpg",
+      "size": 14,
+      "publish_time": 1744473600000,
+      "artist": "盛宇D-SHINE"
+    },
+    {
+      "id": 147661078,
+      "name": "Shine Together",
+      "pic_url": "http://p2.music.126.net/AEXVd82mGDIsLxo6JsaxsA==/109951167629424619.jpg",
+      "size": 1,
+      "publish_time": 1657209600000,
+      "artist": "Talking Angela"
+    },
+    {
+      "id": 21680,
+      "name": "闪亮每一天SHINING新歌 + 精选",
+      "pic_url": "http://p2.music.126.net/yMolwZ_1GYoSwQgKbcRo4A==/109951165585653730.jpg",
+      "size": 32,
+      "publish_time": 1038326400000,
+      "artist": "陈慧琳"
+    },
+    {
+      "id": 379125111,
+      "name": "Shine Together",
+      "pic_url": "http://p2.music.126.net/2PzHWmttn-f3UsIhEN3kJQ==/109951173303823948.jpg",
+      "size": 12,
+      "publish_time": 1780156800000,
+      "artist": "Solar5"
+    },
+    {
+      "id": 97030700,
+      "name": "Shining girl",
+      "pic_url": "http://p1.music.126.net/DrWXRhd1yJfWWs43JCFxrQ==/109951165401098203.jpg",
+      "size": 1,
+      "publish_time": 1603036800000,
+      "artist": "Stake"
+    },
+    {
+      "id": 365049022,
+      "name": "Shine like a diamond",
+      "pic_url": "http://p1.music.126.net/Lm2woM36muzKJ9ef7YEhig==/109951172848911099.jpg",
+      "size": 1,
+      "publish_time": 1772822872000,
+      "artist": "乐乐仔"
+    },
+    {
+      "id": 167222403,
+      "name": "SHINE",
+      "pic_url": "http://p1.music.126.net/hy8Ek6MZlEzk6axLpgYxKg==/109951168665355751.jpg",
+      "size": 1,
+      "publish_time": 1686844800000,
+      "artist": "MXRGUEL"
+    },
+    {
+      "id": 2897074,
+      "name": "Shine",
+      "pic_url": "http://p1.music.126.net/OilpRvLua3HaABkdRJBntw==/5864795022841205.jpg",
+      "size": 1,
+      "publish_time": 1401379200000,
+      "artist": "Felix Jaehn"
+    },
+    {
+      "id": 357604687,
+      "name": "《骄阳似我Shine on Me》OST",
+      "pic_url": "http://p1.music.126.net/j-lRtrVJTJhD97Dvoa2jRQ==/109951172556267118.jpg",
+      "size": 3,
+      "publish_time": 1767801600000,
+      "artist": "边宇钧"
+    },
+    {
+      "id": 257579574,
+      "name": "U already shine",
+      "pic_url": "http://p1.music.126.net/bDMiH_J-TJ5KbMJSlhv5ng==/109951170294991705.jpg",
+      "size": 2,
+      "publish_time": 1734710400000,
+      "artist": "尼斯末NISMO"
+    },
+    {
+      "id": 350437095,
+      "name": "亮剑",
+      "pic_url": "http://p1.music.126.net/W0Sp9PntnUHXuxBkZ5vfHQ==/109951172283905949.jpg",
+      "size": 1,
+      "publish_time": 1763049600000,
+      "artist": "盛宇D-SHINE"
+    },
+    {
+      "id": 81667560,
+      "name": "Shining Soul",
+      "pic_url": "http://p1.music.126.net/zyBn08sczILjHwHeI0_dmw==/109951164374953019.jpg",
+      "size": 13,
+      "publish_time": 1568935618992,
+      "artist": "辉子"
+    },
+    {
+      "id": 154512354,
+      "name": "Shining Star",
+      "pic_url": "http://p1.music.126.net/iksOJf3SDr9FYkPAo0L8aw==/109951168039110314.jpg",
+      "size": 3,
+      "publish_time": 1604731419030,
+      "artist": "动画狂想曲"
+    },
+    {
+      "id": 38437677,
+      "name": "Shine",
+      "pic_url": "http://p1.music.126.net/35bzR7nyMVBSoazlVSI3nQ==/109951168029735839.jpg",
+      "size": 12,
+      "publish_time": 1206633600007,
+      "artist": "Estelle"
+    },
+    {
+      "id": 256899099,
+      "name": "Shine Forever",
+      "pic_url": "http://p1.music.126.net/TH8UCPIegG3mMJURWuS7jA==/109951170260033278.jpg",
+      "size": 13,
+      "publish_time": 1735660800000,
+      "artist": "Lil Shine"
+    },
+    {
+      "id": 3140009,
+      "name": "Brave Shine",
+      "pic_url": "http://p1.music.126.net/Oq5N_nqvFNIFhEJFeNJ9KQ==/109951166198315029.jpg",
+      "size": 5,
+      "publish_time": 1433260800000,
+      "artist": "Aimer"
+    },
+    {
+      "id": 383290797,
+      "name": "Come on and Shine",
+      "pic_url": "http://p1.music.126.net/cRMA85J8hf3m13JLPFCptw==/109951173447122504.jpg",
+      "size": 6,
+      "publish_time": 1782489600000,
+      "artist": "Per Sahlström"
+    },
+    {
+      "id": 367326959,
+      "name": "岁的界园志异OST",
+      "pic_url": "http://p1.music.126.net/zvS4veoOVCAR4vqua9xrRw==/109951172923059549.jpg",
+      "size": 15,
+      "publish_time": 1774195200000,
+      "artist": "塞壬唱片-MSR"
+    },
+    {
+      "id": 2080139,
+      "name": "Shine A Light",
+      "pic_url": "http://p1.music.126.net/T_EokS2ps9H7fIWlCS-aHA==/109951171975360737.jpg",
+      "size": 21,
+      "publish_time": 1269878400000,
+      "artist": "G-DRAGON"
+    },
+    {
+      "id": 88168498,
+      "name": "Shining",
+      "pic_url": "http://p1.music.126.net/9Qr9FrMQP__D8QayvvISUg==/109951164914971931.jpg",
+      "size": 1,
+      "publish_time": 1589472000000,
+      "artist": "Gareth.T"
+    },
+    {
+      "id": 367470391,
+      "name": "王者荣耀 游戏原声 阿轲 罗刹妄海",
+      "pic_url": "http://p1.music.126.net/jHDWniuE_uNNgSS7hohVsQ==/109951172930055770.jpg",
+      "size": 1,
+      "publish_time": 1774195200000,
+      "artist": "王者荣耀"
+    },
+    {
+      "id": 274706820,
+      "name": "G-BLOCK Mixtape",
+      "pic_url": "http://p1.music.126.net/_aAi9WloeOAgOx96pmwIZQ==/109951171415121736.jpg",
+      "size": 14,
+      "publish_time": 1749312000000,
+      "artist": "GAI周延"
+    },
+    {
+      "id": 141425651,
+      "name": "锦上添花FREESTYLE",
+      "pic_url": "http://p1.music.126.net/o0cUWjdtaDlfT0avroe_bg==/109951167125277797.jpg",
+      "size": 1,
+      "publish_time": 1646620764476,
+      "artist": "盛宇D-SHINE"
+    },
+    {
+      "id": 383017416,
+      "name": "My Way (由我)",
+      "pic_url": "http://p1.music.126.net/nX5erU-1mEkIvsiccOR_TA==/109951173439553505.jpg",
+      "size": 1,
+      "publish_time": 1782144000000,
+      "artist": "严浩翔"
+    },
+    {
+      "id": 170217114,
+      "name": "倒计时",
+      "pic_url": "http://p1.music.126.net/cfXydkEfQVl-b2h7h-Tdjw==/109951171504293421.jpg",
+      "size": 10,
+      "publish_time": 1690128000000,
+      "artist": "派克特（PACT）"
+    },
+    {
+      "id": 379532234,
+      "name": "Atmos - The 6th Mini Album",
+      "pic_url": "https://p1.music.126.net/AbjIfeharTONLMANfrYgIg==/109951173317134153.jpg",
+      "size": 6,
+      "publish_time": 1780243200000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090717,
+      "name": "Romeo",
+      "pic_url": "http://p1.music.126.net/CvKWy6BdW0DkbKSQwqSpdg==/902699046427785.jpg",
+      "size": 6,
+      "publish_time": 1242576000000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090716,
+      "name": "Year of Us",
+      "pic_url": "http://p2.music.126.net/eqTumnvptxNqoEuvf8EtMA==/910395627822275.jpg",
+      "size": 6,
+      "publish_time": 1255795200000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2090714,
+      "name": "Hello",
+      "pic_url": "http://p1.music.126.net/wsfHmMpVc4vKx5WVIYqJfA==/933485372006826.jpg",
+      "size": 16,
+      "publish_time": 1286121600000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2436063,
+      "name": "SHINee The 3rd Album Chapter 2. 'Why So Serious? -The Misconceptions Of Me'",
+      "pic_url": "https://p1.music.126.net/wA4zOshDWisNYMuLItWOwg==/109951168279720972.jpg",
+      "size": 9,
+      "publish_time": 1366905600000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 2685114,
+      "name": "The 5th Mini Album 'Everybody'",
+      "pic_url": "http://p2.music.126.net/udVBxK1SiPtizHLMgudWLw==/109951168279734020.jpg",
+      "size": 7,
+      "publish_time": 1381680000000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 3152277,
+      "name": "Odd - The 4th Album",
+      "pic_url": "https://p2.music.126.net/zejgPNBcbhL19Bjt4JKyWA==/109951168276995941.jpg",
+      "size": 11,
+      "publish_time": 1431878400000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 3233015,
+      "name": "Married To The Music - The 4th Album Repackage",
+      "pic_url": "http://p2.music.126.net/tjqdlNgXIIJ667HLyffcOg==/109951168277004805.jpg",
+      "size": 15,
+      "publish_time": 1438531200000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 123395209,
+      "name": "Don't Call Me - The 7th Album",
+      "pic_url": "http://p2.music.126.net/p0A3CW2bqubGsgubJoqyWg==/109951167577623346.jpg",
+      "size": 9,
+      "publish_time": 1613923200000,
+      "artist": "SHINee"
+    },
+    {
+      "id": 125906675,
+      "name": "Atlantis - The 7th Album Repackage",
+      "pic_url": "https://p2.music.126.net/nRvXs84r1b1FSGZCw-RO_Q==/109951167577622853.jpg",
+      "size": 12,
+      "publish_time": 1618156800000,
+      "artist": "SHINee"
+    }
+  ]
+}
